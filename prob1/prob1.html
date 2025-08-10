@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: serif; /* Default font, often Times New Roman or similar */
+            margin: 20px;
+            /* Minimal styling to match the bare-bones look of the image */
+        }
+        h1 {
+            font-size: 2em; /* Default large heading size */
+            margin-bottom: 20px;
+        }
+        div {
+            margin-bottom: 10px; /* Space between form groups */
+        }
+        label {
+            display: block; /* Make label appear on its own line */
+            margin-bottom: 5px; /* Small space between label and input */
+            font-weight: bold; /* Make labels bold */
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="number"] {
+            padding: 2px; /* Small padding */
+            border: 1px solid #a0a0a0; /* Light grey border */
+            width: 200px; /* Approximate width from the image */
+        }
+        button {
+            padding: 5px 15px; /* Padding for the button */
+            border: 1px solid #707070; /* Default button border */
+            background-color: #e0e0e0; /* Default button background */
+            border-radius: 3px; /* Slightly rounded corners */
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+
+    <form action="#" method="post">
+        <div>
+            <label for="name">Name:</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="email">Email:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+        </div>
+
+        <div>
+            <label for="age">Age:</label>
+            <input
+                type="number"
+                id="age"
+                name="age"
+                placeholder="Enter"
+                min="1"
+                max="120"
+                required
+            >
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
